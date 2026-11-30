@@ -10,7 +10,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 -- CONFIG GERAL (tudo centralizado aqui)
 -- ============================================================================
 local CFG = {
-	TITLE = "Zenith Hub",
+	TITLE = "Constipated Hub",
 	RAYFIELD_URL = "https://sirius.menu/gen2", -- Gen2 estável (oficial)
 	THEME = "amethyst", -- default | cobalt | ember | amethyst | frost | rose
 	DEPTH = 16,
